@@ -1,0 +1,18 @@
+# Credenciais
+backend/.env
+frontend/.env
+
+# Ambientes virtuais
+backend/venv/
+frontend/node_modules/
+
+# Build
+frontend/dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Sistema
+.DS_Store

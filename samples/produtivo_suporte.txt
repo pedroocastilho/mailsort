@@ -1,0 +1,18 @@
+De: carlos.mendes@empresa.com.br
+Para: suporte@financeira.com.br
+Assunto: Problema no acesso ao portal de investimentos
+Data: 15/01/2025 09:42
+
+Bom dia,
+
+Estou tentando acessar o portal de investimentos desde ontem à tarde, mas continuo recebendo a mensagem "Usuário não autorizado" ao tentar visualizar minha carteira.
+
+Já tentei redefinir a senha e acessar por outro navegador, mas o problema persiste. Preciso verificar minha posição em renda fixa com urgência, pois tenho um vencimento amanhã.
+
+Meu CPF de cadastro: 123.456.789-00
+Número do cliente: 789456
+
+Poderiam verificar o que está acontecendo?
+
+Atenciosamente,
+Carlos Mendes
