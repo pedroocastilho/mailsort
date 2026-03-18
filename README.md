@@ -140,6 +140,12 @@ Arquivos `.pdf` têm seu texto extraído via `pdfplumber` antes de entrar na pip
 
 **Modelo:** `claude-haiku-4-5-20251001` com `temperature` baixa para respostas consistentes e determinísticas.
 
+## Disponibilidade
+
+O backend está hospedado no Render (plano gratuito) e monitorado via UptimeRobot 
+a cada 5 minutos para evitar cold start. O endpoint `/health` é usado como 
+heartbeat para manter o servidor ativo.
+
 ---
 
 *Pedro Castilho • castilhodev.com.br • github.com/pedroocastilho*
