@@ -142,9 +142,20 @@ Arquivos `.pdf` têm seu texto extraído via `pdfplumber` antes de entrar na pip
 
 ## Disponibilidade
 
-O backend está hospedado no Render (plano gratuito) e monitorado via UptimeRobot 
-a cada 5 minutos para evitar cold start. O endpoint `/health` é usado como 
+O backend está hospedado no Render (plano gratuito) e monitorado via UptimeRobot
+a cada 5 minutos para evitar cold start. O endpoint `/health` é usado como
 heartbeat para manter o servidor ativo.
+
+> **Nota sobre a primeira requisição:** O Render no plano gratuito realiza 
+> spin down do servidor após períodos de inatividade, ignorando pings externos.
+> Isso significa que a primeira requisição após um período sem uso pode levar 
+> entre 30 e 60 segundos enquanto o servidor reinicia. As requisições seguintes 
+> respondem normalmente em ~250ms.
+>
+> Para eliminar esse comportamento, a solução seria migrar para um plano pago 
+> no Render, ou utilizar plataformas como Railway ou Fly.io que oferecem 
+> instâncias sempre ativas no plano gratuito. Para o contexto atual de portfólio, 
+> o cold start ocasional é aceitável.
 
 ---
 
